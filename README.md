@@ -272,7 +272,8 @@ docker run --rm -u "$(id -u):$(id -g)" -v "$(pwd)":/app -w /app <immagine> \
 python3 dati/osd734/confronta_risultati.py        # 1.033 artefatti, fase per fase
 ```
 
-Il confronto termina con `RISULTATI IDENTICI` oppure indica il primo artefatto diverso.
+Il confronto mette a fronte gli artefatti di un'esecuzione con le impronte in `dati/osd734/`
+e indica, fase per fase, il primo artefatto diverso.
 La regola rigorosa è attiva: si esegue da un clone senza modifiche. Dettagli e requisiti
 misurati sono in `dati/osd734/README.md`; ogni altro dataset ha il suo README in `dati/`.
 
@@ -306,8 +307,6 @@ Si apre una issue su GitHub, nel repository da cui viene il clone, allegando l'u
 Una versione dello strumento è un commit (o un tag) di questo repository insieme al digest
 della sua immagine: i due insieme identificano i risultati.
 
-- **`v0.1.0`** (`amplicon16s`, la pipeline): commit `133ba16`, immagine
-  `ghcr.io/colasantoemanuele-cloud/amplicon16s@sha256:930dda008581b24cc3a3fea718c0fed3690b011958bf1716c643f92056970154`.
 - **Analisi ecologiche 0.3.0** (`amplicon16s_eco`): tag `eco-0.3.0`, immagine
   `ghcr.io/colasantoemanuele-cloud/amplicon16s@sha256:1804fc57d76d0223773da610046cb74ad49c9358461c92dcd08c6762af5f5938`.
   Contiene:

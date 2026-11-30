@@ -193,10 +193,8 @@ Non si confrontano i manifesti, la configurazione registrata in `00_config/`, i 
 il report: portano date, identificativi dell'esecuzione e percorsi, e differiscono per
 costruzione fra due esecuzioni.
 
-**A che cosa si riferiscono i checksum.** All'esecuzione di riferimento della v0.1.0:
-`config_osd734.yaml` del tag `v0.1.0` (filogenesi disattivata, regola rigorosa sulla
-provenienza attiva), il codice del repository a quel tag e l'immagine della v0.1.0,
-`ghcr.io/colasantoemanuele-cloud/amplicon16s@sha256:930dda008581b24cc3a3fea718c0fed3690b011958bf1716c643f92056970154`.
+**A che cosa si riferiscono i checksum.** All'esecuzione di `config_osd734.yaml`
+(filogenesi disattivata, regola rigorosa sulla provenienza attiva).
 `run.threads` non incide sui risultati. Un'immagine costruita da `container/Dockerfile`
 (immagine di partenza ancorata per digest, pacchetti R dell'istantanea datata e di
 `renv.lock`, dada2 1.36.0.1) non e' la stessa immagine: ha gli stessi pacchetti alle

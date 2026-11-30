@@ -309,7 +309,8 @@ filter:
   min_relative_abundance: 0.1            # percentuale: 0,1%
   scope: sample
 alpha:
-  method: none                           # niente rarefazione: c'e' il filtro
+  method: none                           # niente rarefazione: c'e' il filtro; togli rarefy_depth
+                                         # e rarefy_iterations, altrimenti E-ECO-01
 ord:
   methods: [pcoa, tsne]
   distances: [bray]
