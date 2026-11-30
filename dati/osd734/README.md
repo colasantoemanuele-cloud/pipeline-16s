@@ -198,9 +198,10 @@ costruzione fra due esecuzioni.
 `run.threads` non incide sui risultati. Un'immagine costruita da `container/Dockerfile`
 (immagine di partenza ancorata per digest, pacchetti R dell'istantanea datata e di
 `renv.lock`, dada2 1.36.0.1) non e' la stessa immagine: ha gli stessi pacchetti alle
-stesse versioni, ma le impronte si riferiscono a quella pubblicata. Fuori dal container,
-con un'altra versione di R o dei pacchetti, i risultati possono differire senza che
-l'esecuzione sia sbagliata: il confronto prova l'identita', non la correttezza.
+stesse versioni, ma le impronte si riferiscono all'esecuzione di `config_osd734.yaml`.
+Fuori dal container, con un'altra versione di R o dei pacchetti, i risultati possono
+differire senza che l'esecuzione sia sbagliata: il confronto prova l'identita', non la
+correttezza.
 
 L'oggetto finale di riferimento ha 451 campioni e 1.737 varianti; gli artefatti dei
 manifesti di fase sono 1.033, e i file consegnati di `12_final/` sei.
